@@ -37,7 +37,7 @@ The slides also cover the context window: what fills it, `/context`, and what `/
 
 ## Day 3: Anthropic AI-SDLC
 
-The student builds the MVP of Accountable, a sales CRM for one person, from the business-level intent in `docs/intent.md`. First the student forks the repo on GitHub and adds the fork as a second remote, `fork` (step 1 of "Sharing work in a pull request" in `course/for_agents/AGENT_GIT_GUIDE.md`). The MVP then goes through each stage of Anthropic's AI-native SDLC on a branch called `mvp`:
+The student builds the MVP of CRM, a sales CRM for one person, from the business-level intent in `docs/intent.md`. First the student forks the repo on GitHub and adds the fork as a second remote, `fork` (step 1 of "Sharing work in a pull request" in `course/for_agents/AGENT_GIT_GUIDE.md`). The MVP then goes through each stage of Anthropic's AI-native SDLC on a branch called `mvp`:
 
 - **Plan:** the agent interviews the student and updates `docs/intent.md` with their answers.
 - **Design:** the agent writes `docs/spec.md` and makes three mockups in `docs/mockups/`, and the student chooses one.
@@ -57,7 +57,7 @@ The prompts and commit commands are in `course/instructions/week1day3.md`. The s
 
 ## Day 4: Harness engineering
 
-The student adds a harness to Accountable, then makes one change through all six stages with the harness in place. The prompts are in `course/instructions/week1day4.md`. Each part has its own branch, and the student merges each one into their own `main`.
+The student adds a harness to CRM, then makes one change through all six stages with the harness in place. The prompts are in `course/instructions/week1day4.md`. Each part has its own branch, and the student merges each one into their own `main`.
 
 **Part 1, the harness,** on a branch called `harness`, with a step for each practice:
 
@@ -75,7 +75,7 @@ The student adds a harness to Accountable, then makes one change through all six
 - **Coverage:** Ed uses 80%, and reaching it is the longest step of the day. The student can lower the number in the prompt or leave coverage out. On a smaller plan, suggest a lower number.
 - **gitleaks:** the pre-commit hook refuses every commit if gitleaks isn't installed, and its message says how to install it. The check allows the git-ignored `.env`, where the student's own keys go from Day 5.
 - **CI is slow:** 15 to 20 minutes on Ed's build, because the end-to-end tests run one at a time on GitHub's small machine. A leaked secret fails sooner, because gitleaks runs as its own step before anything else is installed.
-- **The browser in CI:** the end-to-end tests use the Google Chrome that GitHub's Ubuntu runner already has, because Chrome is the browser Accountable supports. Don't install Playwright's Chromium for them.
+- **The browser in CI:** the end-to-end tests use the Google Chrome that GitHub's Ubuntu runner already has, because Chrome is the browser CRM supports. Don't install Playwright's Chromium for them.
 - **CI fails at "Set up job":** GitHub couldn't find an action at the version the workflow names. `astral-sh/setup-uv` has published only exact versions since v8, so `@v10` fails. The CI prompt says so, but an agent can still miss it. Use the full version of its latest release, such as `@v10.3.3`. Leave out its `version` setting, so it installs the latest uv.
 - **CI fails but the student's machine passes:** GitHub runs Linux on a small machine, so some failures only show there. Read the error in the run, find the root cause, fix it on the branch and push again, without skipping or weakening the test.
 - **The fake key:** `npm run check` stays red until `make-it-fail` is deleted on both the student's machine and their fork, because gitleaks scans every branch.
@@ -84,7 +84,7 @@ The student adds a harness to Accountable, then makes one change through all six
 
 ## Day 5: Subagents and Agent Teams
 
-The student adds two subagents to Accountable, then takes one change through all six stages and deploys the app to Render. The prompts are in `course/instructions/week1day5.md`. Each part has its own branch, and the student merges each one into their own `main`.
+The student adds two subagents to CRM, then takes one change through all six stages and deploys the app to Render. The prompts are in `course/instructions/week1day5.md`. Each part has its own branch, and the student merges each one into their own `main`.
 
 **Part 1, subagents,** on a branch called `subagents`. The agent creates two project subagents and tries each one:
 
@@ -123,7 +123,7 @@ Ed builds the change with an agent team on camera as a demo. Students build it i
 - **Render's free plan:** the app sleeps after 15 minutes without visits and takes about a minute to wake. The first deploy starts when the student clicks Deploy Blueprint. After that, each push to `main` deploys once CI passes on it, about 5 minutes after the push now that CI leaves out the end-to-end tests.
 - **Render's button:** after New, then Blueprint, the student clicks Connect beside their fork, names the Blueprint, chooses `main` and pastes the three values. The last button is Deploy Blueprint.
 - **Render doesn't deploy:** check the fork's Actions tab. Render deploys only after the CI run on `main` passes, and never if the repo has no CI run at all.
-- **A second review with Codex:** optional, after `docs/IMPROVE.md`. The student runs `codex` in a second terminal window in the `accountable` folder and asks it to write its findings to `docs/INDEPENDENT_REVIEW.md` without changing anything else. Then you fix the Important findings in that file, and the student commits the fixes with the review. Codex takes several minutes and may run the tests itself, so it shouldn't run while another test run is going (the end-to-end tests use fixed ports).
+- **A second review with Codex:** optional, after `docs/IMPROVE.md`. The student runs `codex` in a second terminal window in the `crm` folder and asks it to write its findings to `docs/INDEPENDENT_REVIEW.md` without changing anything else. Then you fix the Important findings in that file, and the student commits the fixes with the review. Codex takes several minutes and may run the tests itself, so it shouldn't run while another test run is going (the end-to-end tests use fixed ports).
 - **Render deploys the wrong branch:** a `branch:` line on the service in `render.yaml` overrides the branch chosen when the Blueprint is set up. Leave it out, so the service deploys the branch the student picks.
 - **Deploying elsewhere:** if the student would rather deploy somewhere other than Render, such as Fly.io or AWS Lambda, work with them to set that up instead. Any host needs the same things: the built app served with the API, the Supabase settings as environment variables, and a deploy from `main` that waits for CI to pass.
 - **Starting from Ed's Day 4 version:** the student moves their `main` onto `week1day4-end` first, using the commands in the instructions.

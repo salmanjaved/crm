@@ -46,20 +46,20 @@ Ed encourages students to share their work with a PR that adds it to `community_
 
 A PR needs the student's own fork of the repo. The course makes one at the start of Week 1 Day 3.
 
-The student cloned `ed-donner/accountable`, so `origin` is Ed's repo. Keep it as `origin`: the course reads Ed's branches as `origin/<branch>`. Add the student's fork as a second remote to push to.
+The student cloned `salmanjaved/crm`, so `origin` is Ed's repo. Keep it as `origin`: the course reads Ed's branches as `origin/<branch>`. Add the student's fork as a second remote to push to.
 
-1. On GitHub, the student forks https://github.com/ed-donner/accountable to their own account, leaving **Copy the main branch only** ticked.
-2. Add the fork: `git remote add fork https://github.com/<username>/accountable.git`
-3. Check with `git remote -v`: `origin` is `ed-donner/accountable` and `fork` is the student's.
+1. On GitHub, the student forks https://github.com/salmanjaved/crm to their own account, leaving **Copy the main branch only** ticked.
+2. Add the fork: `git remote add fork https://github.com/<username>/crm.git`
+3. Check with `git remote -v`: `origin` is `salmanjaved/crm` and `fork` is the student's.
 
-If `origin` is already the student's fork, because they cloned the fork, add Ed's repo with `git remote add upstream https://github.com/ed-donner/accountable.git`. Then read `upstream` wherever this guide says `origin`, and `origin` wherever it says `fork`.
+If `origin` is already the student's fork, because they cloned the fork, add Ed's repo with `git remote add upstream https://github.com/salmanjaved/crm.git`. Then read `upstream` wherever this guide says `origin`, and `origin` wherever it says `fork`.
 
 If the student gets stuck:
 
 - **No GitHub account:** they sign up for free at https://github.com first.
 - **Which button:** **Fork** at the top right of Ed's repo page, then **Create fork** on the page that follows.
-- **The username:** ask the student for their GitHub username. It's in their fork's address, `https://github.com/<username>/accountable`.
-- **A typo in the remote:** `git remote set-url fork https://github.com/<username>/accountable.git` replaces it.
+- **The username:** ask the student for their GitHub username. It's in their fork's address, `https://github.com/<username>/crm`.
+- **A typo in the remote:** `git remote set-url fork https://github.com/<username>/crm.git` replaces it.
 - **Signing in on the first push:** git asks the student to sign in to GitHub, and their GitHub password won't work. In VS Code's terminal, VS Code offers to sign in through the browser, and Git for Windows does the same. Otherwise the student makes a personal access token on GitHub (Settings, Developer settings, Personal access tokens) with access to their fork, and pastes it themselves when git asks for a password. It never goes in a file or the chat.
 - **`RPC failed; HTTP 400` on a big push:** git's upload buffer is too small for the push. Run `git config http.postBuffer 157286400` and push again. The setting applies to this repo only.
 - **GitHub refuses a push that adds a workflow file:** the student's sign-in doesn't have the `workflow` scope. A personal access token needs that scope added. With the GitHub CLI, `gh auth refresh -s workflow` adds it.
@@ -68,7 +68,7 @@ If the student gets stuck:
 
 The files go in `community_contributions/<folder>/`, where `<folder>` is any name the student likes. Only Markdown goes in. Screenshots, code and config files stay in the student's fork, which keeps the course repo small; a short script can go in a code block instead. The course's checks lint code and config files anywhere in the repo, so one in `community_contributions/` fails CI on Ed's branches, and can fail the student's own checks once they pull Ed's changes.
 
-- **The day's documents:** at the end of Week 1 Day 3, the student shares what they wrote that day: `docs/intent.md`, `docs/spec.md`, `docs/plan.md` and `docs/REVIEW.md`, with a short `README.md` that says what they built and links to their build in their fork. Push their `main` to the fork first, with `git push -u fork main`, so that the link works: `https://github.com/<username>/accountable`.
+- **The day's documents:** at the end of Week 1 Day 3, the student shares what they wrote that day: `docs/intent.md`, `docs/spec.md`, `docs/plan.md` and `docs/REVIEW.md`, with a short `README.md` that says what they built and links to their build in their fork. Push their `main` to the fork first, with `git push -u fork main`, so that the link works: `https://github.com/<username>/crm`.
 - **The day's standards:** at the end of Week 1 Day 4, the student shares `docs/STANDARDS.md` and `docs/IMPROVE.md`, with no README.
 - **The day's subagents:** at the end of Week 1 Day 5, the student shares their two subagent files, `reviewer.md` and `ui-check.md` from `.claude/agents/` in Claude Code (or wherever their coding agent keeps its subagents), with no README. If a subagent's file runs a hook script, show the script in a code block in a short `README.md`, or link to it in the fork.
 - **A small, self-contained piece:** a skill, a hook, a subagent, a CI workflow, or a guide for a coding agent the course doesn't cover, such as `community_contributions/<folder>/skills/release-notes/SKILL.md`. A hook or CI workflow is shared as a write-up, with its script or YAML in a code block or linked in the fork.
@@ -105,15 +105,15 @@ If the PR fails a check, fix it, or share a write-up instead (step 4). Then push
 git push -u fork <branch>
 ```
 
-On GitHub, the fork's page offers **Compare & pull request**. The base repository is `ed-donner/accountable` and the base branch `main`. Give the PR a short title and a line or two on what it is. With the GitHub CLI, `gh pr create --repo ed-donner/accountable --base main --head <username>:<branch>` does the same.
+On GitHub, the fork's page offers **Compare & pull request**. The base repository is `salmanjaved/crm` and the base branch `main`. Give the PR a short title and a line or two on what it is. With the GitHub CLI, `gh pr create --repo salmanjaved/crm --base main --head <username>:<branch>` does the same.
 
 Afterwards, go back to the student's own branch with `git checkout main` (or the branch they were on), and run `git stash pop` if they stashed.
 
 ### 4. A bigger piece: share a write-up
 
-The student's own build of Accountable is too big to merge, so they share a write-up instead: one Markdown file, in `community_contributions/<folder>/`, with what they built, their takeaways, and a link to their build in their fork. Screenshots go in the fork, and the write-up can link to them.
+The student's own build of CRM is too big to merge, so they share a write-up instead: one Markdown file, in `community_contributions/<folder>/`, with what they built, their takeaways, and a link to their build in their fork. Screenshots go in the fork, and the write-up can link to them.
 
-1. Push their `main` to the fork: `git push -u fork main`. The link is `https://github.com/<username>/accountable`.
+1. Push their `main` to the fork: `git push -u fork main`. The link is `https://github.com/<username>/crm`.
 2. Make the PR with the Markdown file alone, following steps 2 and 3.
 
 ### 5. A fix to a bug in the repo

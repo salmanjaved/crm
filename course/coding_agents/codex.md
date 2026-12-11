@@ -2,7 +2,7 @@
 
 Codex is OpenAI's coding agent. In the lesson I use Claude Code; this guide covers the same day in the Codex CLI, run in the VS Code terminal, with the same steps in the same order.
 
-Run the commands in the VS Code terminal, in your `accountable` folder. On Windows that terminal is PowerShell. `~` means your home folder; in PowerShell the same folder is `$HOME`.
+Run the commands in the VS Code terminal, in your `crm` folder. On Windows that terminal is PowerShell. `~` means your home folder; in PowerShell the same folder is `$HOME`.
 
 ## The commands in each agent
 
@@ -41,7 +41,7 @@ Windows (open a new PowerShell window):
 powershell -ExecutionPolicy ByPass -c "irm https://chatgpt.com/codex/install.ps1 | iex"
 ```
 
-Once you've cloned the repo ([../SETUP.md](../SETUP.md)), start Codex in your `accountable` folder:
+Once you've cloned the repo ([../SETUP.md](../SETUP.md)), start Codex in your `crm` folder:
 
 ```bash
 codex
@@ -120,15 +120,15 @@ Rules are marked experimental in the Codex docs. Restart Codex after adding them
 **Deny reading `.env`.** Codex blocks file reads with a permission profile, a beta feature. Add this to `.codex/config.toml`:
 
 ```toml
-default_permissions = "accountable"
+default_permissions = "crm"
 
-[permissions.accountable]
+[permissions.crm]
 extends = ":workspace"
 
-[permissions.accountable.filesystem]
+[permissions.crm.filesystem]
 glob_scan_max_depth = 3
 
-[permissions.accountable.filesystem.":workspace_roots"]
+[permissions.crm.filesystem.":workspace_roots"]
 "**/*.env" = "deny"
 ```
 
@@ -167,7 +167,7 @@ The new file starts like this, with the brand guidelines below:
 ```markdown
 ---
 name: brand
-description: Accountable's brand guidelines for fonts, colors, surfaces and tone. Use for any UI work.
+description: CRM's brand guidelines for fonts, colors, surfaces and tone. Use for any UI work.
 ---
 ```
 
@@ -198,7 +198,7 @@ It installs into `.agents/skills/frontend-design/` and records the install in `s
 Your repo should now look like this:
 
 ```text
-accountable/
+crm/
 ├── .agents/skills/
 │   ├── brand/SKILL.md           added today
 │   └── frontend-design/         added today
@@ -220,7 +220,7 @@ accountable/
 
 Check each piece:
 
-- [ ] `.codex/config.toml` has the `accountable` permission profile and the `playwright` server
+- [ ] `.codex/config.toml` has the `crm` permission profile and the `playwright` server
 - [ ] `/mcp` lists `playwright`
 - [ ] `/skills` lists `brand` and `frontend-design`
 - [ ] `docs/BRAND.md` is gone, and `AGENTS.md` no longer lists it

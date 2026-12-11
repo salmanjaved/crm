@@ -28,7 +28,7 @@ Open the menu under your initials, where Accounting lists the four reports: the 
 
 ## Optional extra: Claude Code Projects
 
-In the optional last two lectures of the day, I use Claude Code Projects to build Accountable Support, a ticket system for the support team behind Accountable. A coordinator hands each feature to a thread that runs in the cloud, and I review and merge each pull request. It has its own template repo: [ed-donner/accountable-support](https://github.com/ed-donner/accountable-support). Make your own copy with **Use this template** rather than a fork. Every step and the project instructions are in its [course/instructions.md](https://github.com/ed-donner/accountable-support/blob/main/course/instructions.md). Projects are part of Claude Code. If you use a different coding agent, I suggest watching these two lectures.
+In the optional last two lectures of the day, I use Claude Code Projects to build Accountable Support, a ticket system for the support team behind Accountable. A coordinator hands each feature to a thread that runs in the cloud, and I review and merge each pull request. It has its own template repo: [salmanjaved/accountable-support](https://github.com/salmanjaved/accountable-support). Make your own copy with **Use this template** rather than a fork. Every step and the project instructions are in its [course/instructions.md](https://github.com/salmanjaved/accountable-support/blob/main/course/instructions.md). Projects are part of Claude Code. If you use a different coding agent, I suggest watching these two lectures.
 
 ## If you'd rather build it yourself
 

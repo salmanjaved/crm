@@ -4,7 +4,7 @@
 # ///
 """Check the Supabase settings in .env before you build with them.
 
-From the accountable folder:
+From the crm folder:
 
     uv run course/check_supabase.py
 

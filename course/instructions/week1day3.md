@@ -6,7 +6,7 @@ All the prompts to take Accountable's MVP through the six stages, then share you
 
 You share today's documents in a pull request at the end of the day, and that needs your own fork:
 
-1. Open https://github.com/ed-donner/accountable and click **Fork**, then **Create fork**.
+1. Open https://github.com/salmanjaved/accountable and click **Fork**, then **Create fork**.
 2. Add your fork as a second remote, with your GitHub username in place of `<username>`:
 
 ```

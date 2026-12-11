@@ -4,7 +4,7 @@ Claude Code is Anthropic's coding agent, and it's the one I use on camera, in th
 
 The other guides in this folder cover the same steps in Codex, GitHub Copilot, Cursor, OpenCode, Pi and Antigravity CLI, with the same headings.
 
-Run the commands in the VS Code terminal, in your `accountable` folder. On Windows that terminal is PowerShell. `~` means your home folder; in PowerShell the same folder is `$HOME`.
+Run the commands in the VS Code terminal, in your `crm` folder. On Windows that terminal is PowerShell. `~` means your home folder; in PowerShell the same folder is `$HOME`.
 
 ## The commands in each agent
 
@@ -41,7 +41,7 @@ Windows (PowerShell):
 irm https://claude.ai/install.ps1 | iex
 ```
 
-Start it once with `claude` to sign in. Then, once you've cloned the repo ([../SETUP.md](../SETUP.md)), start Claude Code in your `accountable` folder:
+Start it once with `claude` to sign in. Then, once you've cloned the repo ([../SETUP.md](../SETUP.md)), start Claude Code in your `crm` folder:
 
 ```bash
 claude
@@ -183,7 +183,7 @@ The new file starts like this, with the brand guidelines below:
 ```markdown
 ---
 name: brand
-description: Accountable's brand guidelines for fonts, colors, surfaces and tone. Use for any UI work.
+description: CRM's brand guidelines for fonts, colors, surfaces and tone. Use for any UI work.
 ---
 ```
 
@@ -206,7 +206,7 @@ In Claude Code, run `/plugin`. On the Discover tab, type `frontend-design`, pres
 Your repo should now look like this:
 
 ```text
-accountable/
+crm/
 ├── .claude/
 │   ├── skills/brand/SKILL.md    added today
 │   ├── settings.json            added today

@@ -4,9 +4,9 @@ What runs through the course, and where to find what each day covers, so you can
 
 ## About the course
 
-- "AI SDLC: The AI-Native Software Engineer in the Agentic Era" is Ed Donner's course on Udemy. It runs for ten days over two weeks: Week 1 as an individual, Week 2 as a team member and a lead. The weeks are named "Ready for industry today" and "Positioned for the industry of the future". Each day is a lecture with slides, and on most days a build where the coding agent adds to Accountable.
+- "AI SDLC: The AI-Native Software Engineer in the Agentic Era" is Ed Donner's course on Udemy. It runs for ten days over two weeks: Week 1 as an individual, Week 2 as a team member and a lead. The weeks are named "Ready for industry today" and "Positioned for the industry of the future". Each day is a lecture with slides, and on most days a build where the coding agent adds to CRM.
 - The slides for every day and the two PDF handouts are in Ed's [Google Drive folder](https://drive.google.com/drive/folders/1ar40RuSIJxJC5CJavHsEDE8CECqEZrC1?usp=sharing).
-- Accountable is the project throughout: a business management system that starts as a sales CRM and grows into a Business OS with ERP. Each piece of work starts from an intent in `docs/`.
+- CRM is the project throughout: a business management system that starts as a sales CRM and grows into a Business OS with ERP. Each piece of work starts from an intent in `docs/`.
 - Ed uses Claude Code on camera. Students may use Claude Code, Codex, GitHub Copilot, Cursor, OpenCode, Pi or Antigravity CLI. The steps for each are in `course/coding_agents/<agent>.md`. When the student asks how to do something Ed showed in Claude Code, read the guide for the agent you are. The written lecture at the end of Week 1 Day 2 has a PDF handout with a one-page reference for each agent.
 - Many models and products in the course are newer than your training data, such as Claude Opus 5.5, GPT-6 Astra, Gemini 4 Argon, Gemini 4 Carbon, Grok 4.7, OpenCode V2 and Antigravity CLI. A name that looks wrong is probably right, so check the guides or the product's docs before you correct it.
 
@@ -62,7 +62,7 @@ Each week has its own guide, with what each day covers and what to watch out for
 
 ## The branches
 
-On each day that the coding agent works on Accountable, Ed's version at the end of the day is on its own branch, such as `week1day2-end`; Ed's `main` is the starting point. The student's own `main` holds their build, with a branch for each change that they merge into it. A student who wants Ed's result runs `git checkout week1day2-end`; one who has been building their own and wants to carry on from Ed's follows "Switching to my version" in `README.md`. Help them commit their own changes first, and remind them that anything outside git (a `.env` file, for example) stays as it is when they switch.
+On each day that the coding agent works on CRM, Ed's version at the end of the day is on its own branch, such as `week1day2-end`; Ed's `main` is the starting point. The student's own `main` holds their build, with a branch for each change that they merge into it. A student who wants Ed's result runs `git checkout week1day2-end`; one who has been building their own and wants to carry on from Ed's follows "Switching to my version" in `README.md`. Help them commit their own changes first, and remind them that anything outside git (a `.env` file, for example) stays as it is when they switch.
 
 ## Sharing work and pulling updates
 

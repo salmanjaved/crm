@@ -2,7 +2,7 @@
 
 Pi is a small, open source coding agent that you extend yourself. It works with many model providers, including free models on OpenRouter, which makes it one of the free routes for the course. In the lesson I use Claude Code; this guide covers the same day in Pi, run in the VS Code terminal.
 
-Run the commands in the VS Code terminal, in your `accountable` folder. On Windows that terminal is PowerShell. `~` means your home folder; in PowerShell the same folder is `$HOME`.
+Run the commands in the VS Code terminal, in your `crm` folder. On Windows that terminal is PowerShell. `~` means your home folder; in PowerShell the same folder is `$HOME`.
 
 ## The commands in each agent
 
@@ -43,7 +43,7 @@ You can also install with npm (Node 22.19 or later): `npm install -g --ignore-sc
 
 On Windows, Pi runs its shell commands in Git Bash, which came with Git when you followed [../SETUP.md](../SETUP.md).
 
-Once you've cloned the repo ([../SETUP.md](../SETUP.md)), start Pi in your `accountable` folder:
+Once you've cloned the repo ([../SETUP.md](../SETUP.md)), start Pi in your `crm` folder:
 
 ```bash
 pi
@@ -147,7 +147,7 @@ The new file starts like this, with the brand guidelines below:
 ```markdown
 ---
 name: brand
-description: Accountable's brand guidelines for fonts, colors, surfaces and tone. Use for any UI work.
+description: CRM's brand guidelines for fonts, colors, surfaces and tone. Use for any UI work.
 ---
 ```
 
@@ -178,7 +178,7 @@ It installs into `.agents/skills/frontend-design/` and records the install in `s
 Your repo should now look like this:
 
 ```text
-accountable/
+crm/
 ├── .agents/skills/
 │   ├── brand/SKILL.md           added today
 │   └── frontend-design/         added today

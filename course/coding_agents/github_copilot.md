@@ -4,7 +4,7 @@ GitHub Copilot is GitHub's coding agent. It runs in VS Code's chat and as a comm
 
 Copilot Chat in VS Code reads most of the same project files (`AGENTS.md`, `.agents/skills/` and a root `.mcp.json`). Where it differs, there's a note.
 
-Run the commands in the VS Code terminal, in your `accountable` folder. On Windows that terminal is PowerShell. `~` means your home folder; in PowerShell the same folder is `$HOME`.
+Run the commands in the VS Code terminal, in your `crm` folder. On Windows that terminal is PowerShell. `~` means your home folder; in PowerShell the same folder is `$HOME`.
 
 ## The commands in each agent
 
@@ -45,7 +45,7 @@ winget install GitHub.Copilot
 
 Then pick **PowerShell** (version 7) from the terminal's profile list in VS Code, the drop-down beside the **+**.
 
-Once you've cloned the repo ([../SETUP.md](../SETUP.md)), start Copilot in your `accountable` folder:
+Once you've cloned the repo ([../SETUP.md](../SETUP.md)), start Copilot in your `crm` folder:
 
 ```bash
 copilot
@@ -173,7 +173,7 @@ The new file starts like this, with the brand guidelines below:
 ```markdown
 ---
 name: brand
-description: Accountable's brand guidelines for fonts, colors, surfaces and tone. Use for any UI work.
+description: CRM's brand guidelines for fonts, colors, surfaces and tone. Use for any UI work.
 ---
 ```
 
@@ -209,7 +209,7 @@ npx skills add anthropics/skills --skill frontend-design -a github-copilot
 Your repo should now look like this:
 
 ```text
-accountable/
+crm/
 ├── .agents/skills/
 │   └── brand/SKILL.md           added today
 ├── assets/

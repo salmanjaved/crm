@@ -1,8 +1,8 @@
 # Week 1 Day 2 with Cursor
 
-Cursor is an AI code editor built on VS Code, with its own coding agent. In the lesson I use Claude Code in VS Code; this guide covers the same day in Cursor's agent, with the `accountable` folder open in Cursor instead of VS Code. Cursor also has a command-line agent, `agent`, and the guide notes where it differs.
+Cursor is an AI code editor built on VS Code, with its own coding agent. In the lesson I use Claude Code in VS Code; this guide covers the same day in Cursor's agent, with the `crm` folder open in Cursor instead of VS Code. Cursor also has a command-line agent, `agent`, and the guide notes where it differs.
 
-Run the commands in Cursor's terminal, in your `accountable` folder. On Windows that terminal is PowerShell. `~` means your home folder; in PowerShell the same folder is `$HOME`.
+Run the commands in Cursor's terminal, in your `crm` folder. On Windows that terminal is PowerShell. `~` means your home folder; in PowerShell the same folder is `$HOME`.
 
 ## The commands in each agent
 
@@ -158,7 +158,7 @@ The new file starts like this, with the brand guidelines below:
 ```markdown
 ---
 name: brand
-description: Accountable's brand guidelines for fonts, colors, surfaces and tone. Use for any UI work.
+description: CRM's brand guidelines for fonts, colors, surfaces and tone. Use for any UI work.
 ---
 ```
 
@@ -187,7 +187,7 @@ It installs into `.agents/skills/frontend-design/` and records the install in `s
 Your repo should now look like this:
 
 ```text
-accountable/
+crm/
 ├── .agents/skills/
 │   ├── brand/SKILL.md           added today
 │   └── frontend-design/         added today

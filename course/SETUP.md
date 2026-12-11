@@ -43,13 +43,13 @@ In the VS Code terminal:
 ```
 mkdir ~/projects
 cd ~/projects
-git clone https://github.com/ed-donner/accountable
+git clone https://github.com/salmanjaved/crm
 ```
 
 Skip the `mkdir` if you already have a projects folder. Keep it out of folders that OneDrive or iCloud sync.
 
-Then choose **File**, **Open Folder** and pick the `accountable` folder. If VS Code asks whether you trust the authors, choose yes.
+Then choose **File**, **Open Folder** and pick the `crm` folder. If VS Code asks whether you trust the authors, choose yes.
 
 ## Start your coding agent
 
-Opening the folder reloads VS Code and closes the terminal, so open a new one from the **Terminal** menu with **New Terminal**. It opens in the `accountable` folder. Start your agent (`claude` for Claude Code) and accept its prompt to trust the folder. Claude Code ignores the project's settings until you do. Then carry on with the rest of your agent's guide.
+Opening the folder reloads VS Code and closes the terminal, so open a new one from the **Terminal** menu with **New Terminal**. It opens in the `crm` folder. Start your agent (`claude` for Claude Code) and accept its prompt to trust the folder. Claude Code ignores the project's settings until you do. Then carry on with the rest of your agent's guide.

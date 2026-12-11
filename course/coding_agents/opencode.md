@@ -2,7 +2,7 @@
 
 OpenCode is an open source coding agent that works with many model providers, including free models through OpenCode's own service, OpenCode Zen (its docs now call it the OpenCode Console). In the lesson I use Claude Code; this guide covers the same day in OpenCode V2, run in the VS Code terminal. With its free models, OpenCode is one of the free routes for the course. Expect to need patience: free models are slower and less capable than paid ones.
 
-Run the commands in the VS Code terminal, in your `accountable` folder. On Windows that terminal is PowerShell. `~` means your home folder; in PowerShell the same folder is `$HOME`.
+Run the commands in the VS Code terminal, in your `crm` folder. On Windows that terminal is PowerShell. `~` means your home folder; in PowerShell the same folder is `$HOME`.
 
 ## The commands in each agent
 
@@ -44,7 +44,7 @@ There's also a standalone Windows binary on [opencode.ai](https://opencode.ai/do
 
 Be careful with older instructions: `curl https://opencode.ai/install`, without `v2`, installs OpenCode 1, which uses different config keys. If you installed OpenCode 1 with a package manager, remove it first. Both versions use the `opencode` command.
 
-Once you've cloned the repo ([../SETUP.md](../SETUP.md)), start OpenCode in your `accountable` folder:
+Once you've cloned the repo ([../SETUP.md](../SETUP.md)), start OpenCode in your `crm` folder:
 
 ```bash
 opencode
@@ -161,7 +161,7 @@ The new file starts like this, with the brand guidelines below:
 ```markdown
 ---
 name: brand
-description: Accountable's brand guidelines for fonts, colors, surfaces and tone. Use for any UI work.
+description: CRM's brand guidelines for fonts, colors, surfaces and tone. Use for any UI work.
 ---
 ```
 
@@ -190,7 +190,7 @@ It installs into `.agents/skills/frontend-design/` and records the install in `s
 Your repo should now look like this:
 
 ```text
-accountable/
+crm/
 ├── .agents/skills/
 │   ├── brand/SKILL.md           added today
 │   └── frontend-design/         added today

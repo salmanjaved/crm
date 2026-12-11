@@ -34,7 +34,7 @@ Open the app, then look at Products in the top bar and Company settings in the m
 
 ## Optional extra: AWS AI-DLC
 
-In the optional last lecture of the day, I use Claude Code and AWS's AI-DLC v2 to build Accountable Status, a status page for Accountable. It has its own repo: [ed-donner/accountable-status](https://github.com/ed-donner/accountable-status). Every step and prompt is in its [course/instructions.md](https://github.com/ed-donner/accountable-status/blob/main/course/instructions.md).
+In the optional last lecture of the day, I use Claude Code and AWS's AI-DLC v2 to build Accountable Status, a status page for Accountable. It has its own repo: [salmanjaved/accountable-status](https://github.com/salmanjaved/accountable-status). Every step and prompt is in its [course/instructions.md](https://github.com/salmanjaved/accountable-status/blob/main/course/instructions.md).
 
 ## If you'd rather build it yourself
 

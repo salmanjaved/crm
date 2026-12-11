@@ -2,7 +2,7 @@
 
 Antigravity CLI (`agy`) is Google's coding agent for the terminal. It replaced Gemini CLI for personal Google accounts in June 2026, and it works on a free Google account, which makes it one of the free routes for the course. In the lesson I use Claude Code; this guide covers the same day in Antigravity CLI, run in the VS Code terminal.
 
-Run the commands in the VS Code terminal, in your `accountable` folder. On Windows that terminal is PowerShell. `~` means your home folder; in PowerShell the same folder is `$HOME`.
+Run the commands in the VS Code terminal, in your `crm` folder. On Windows that terminal is PowerShell. `~` means your home folder; in PowerShell the same folder is `$HOME`.
 
 ## The commands in each agent
 
@@ -40,7 +40,7 @@ irm https://antigravity.google/cli/install.ps1 | iex
 
 The installer may print lines that start with `ERROR: logging before google.Init`. They're harmless: each one reports a step that worked. If `agy` isn't found afterward, open a new terminal. `agy --version` checks the install.
 
-Once you've cloned the repo ([../SETUP.md](../SETUP.md)), start Antigravity CLI in your `accountable` folder:
+Once you've cloned the repo ([../SETUP.md](../SETUP.md)), start Antigravity CLI in your `crm` folder:
 
 ```bash
 agy
@@ -153,7 +153,7 @@ It asks before running the command that deletes `docs/BRAND.md`; approve it. The
 ```markdown
 ---
 name: brand
-description: Accountable's brand guidelines for fonts, colors, surfaces and tone. Use for any UI work.
+description: CRM's brand guidelines for fonts, colors, surfaces and tone. Use for any UI work.
 ---
 ```
 
@@ -184,7 +184,7 @@ It installs into `.agents/skills/frontend-design/` and records the install in `s
 Your repo should now look like this:
 
 ```text
-accountable/
+crm/
 ├── .agents/
 │   ├── mcp_config.json          added today
 │   └── skills/
